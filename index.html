@@ -13,9 +13,11 @@
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="westwood-redesign.css">
   <link rel="stylesheet" href="westwood-upcoming.css">
+  <link rel="stylesheet" href="westwood-motion.css">
   <script src="westwood-upcoming.js" defer></script>
+  <script src="westwood-motion.js" defer></script>
 </head>
-<body class="westwood-redesign">
+<body class="westwood-redesign ww-motion-home">
   <a class="skip-link" href="#main">Skip to content</a>
 
   <div class="topbar">
@@ -72,7 +74,7 @@
       <div class="container ww-hero-layout">
         <div class="ww-hero-copy">
           <p class="ww-kicker">A Project of Punjab Group of Colleges</p>
-          <h1 id="ww-title">STEP Academy<br><span>Westwood Campus</span></h1>
+          <h1 id="ww-title" aria-label="STEP Academy Westwood Campus"><span class="ww-hero-name">STEP Academy</span><br><span class="ww-hero-gold">Westwood Campus</span></h1>
           <p class="ww-subtitle">Matric, FSc, ICS and entry test preparation in Thokar Niaz Baig, Lahore.</p>
           <div class="ww-actions">
             <a class="btn btn-primary ww-action-primary" href="#admissions">Ask About Admissions <span aria-hidden="true">→</span></a>
@@ -80,7 +82,9 @@
           </div>
         </div>
         <figure class="ww-hero-media">
-          <img src="assets/images/westwood-campus-exterior.webp" width="1180" height="772" fetchpriority="high" alt="Entrance to STEP Academy’s Westwood Campus in Thokar Niaz Baig, Lahore">
+          <div class="ww-hero-image-frame">
+            <img src="assets/images/westwood-campus-exterior.webp" width="1180" height="772" fetchpriority="high" alt="Entrance to STEP Academy’s Westwood Campus in Thokar Niaz Baig, Lahore">
+          </div>
           <figcaption class="ww-campus-caption">Westwood Campus <span>Thokar Niaz Baig, Lahore</span></figcaption>
         </figure>
       </div>
@@ -99,6 +103,11 @@
           <article class="ww-season-card ww-season-whiz" id="whiz-scholarship" data-whiz-window>
             <div class="ww-season-label"><time datetime="2026-12-13">Sunday, 13 December 2026</time><span>Class 8 to Pre-9th</span></div>
             <h3>WHIZ Scholarship Test</h3>
+            <div class="ww-whiz-clock" data-whiz-clock hidden>
+              <span class="ww-whiz-clock-label">Until test day · Pakistan time</span>
+              <span class="ww-whiz-clock-value" role="timer" aria-live="off" data-whiz-clock-value></span>
+              <button class="ww-whiz-clock-toggle" type="button" data-whiz-clock-toggle>Hide countdown</button>
+            </div>
             <p>For students currently in Class 8 who want to compete for a scholarship as they move into Pre-9th.</p>
             <p class="ww-season-deadline" data-whiz-registration>Free registration · Apply by <time datetime="2026-12-12">12 December</time></p>
             <a class="ww-season-button" href="https://wa.me/923024112288?text=Hello%2C%20I%E2%80%99d%20like%20to%20enquire%20about%20registration%20for%20the%20WHIZ%20Scholarship%20Test%20for%20Class%208%20at%20STEP%20Academy%20Westwood%20Campus." data-whiz-registration>Ask About WHIZ Registration <span aria-hidden="true">→</span></a>
@@ -880,6 +889,17 @@
       <span>Designed for clarity. Built for learning.</span>
     </div>
   </footer>
+
+  <nav class="ww-contact-dock" aria-label="Quick campus contact">
+    <a class="ww-dock-whatsapp" href="https://wa.me/923232060059" aria-label="WhatsApp Westwood Campus">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 11.5a8.5 8.5 0 0 1-8.5 8.5 8.7 8.7 0 0 1-4.1-1L3 20.5l1.5-5.1a8.5 8.5 0 1 1 16.5-3.9Z"/><path d="M9 8.5c0 3 3 6 6 6"/></svg>
+      <span>WhatsApp</span>
+    </a>
+    <a class="ww-dock-call" href="tel:+923232060059" aria-label="Call Westwood Campus">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 4H5a1 1 0 0 0-1 1c0 8.3 6.7 15 15 15a1 1 0 0 0 1-1v-3l-4-2-1.5 2.2a13 13 0 0 1-6.7-6.7L10 8Z"/></svg>
+      <span>Call</span>
+    </a>
+  </nav>
 
   <!-- Keyboard-accessible Sports Fest photo viewer; operates independently of existing script.js -->
   <dialog class="sports-lightbox" id="sports-lightbox" aria-label="Sports Fest 2026 photograph viewer">
