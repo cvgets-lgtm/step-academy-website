@@ -714,15 +714,26 @@ if (whyStepSection) {
 }
 
 if (menuButton && nav) {
-  menuButton.addEventListener('click', () => {
-    const open = nav.classList.toggle('open');
+  function setMenuOpen(open) {
+    nav.classList.toggle('open', open);
     menuButton.setAttribute('aria-expanded', String(open));
+  }
+
+  menuButton.addEventListener('click', () => {
+    setMenuOpen(!nav.classList.contains('open'));
   });
 
   navLinks.forEach(link => link.addEventListener('click', () => {
-    nav.classList.remove('open');
-    menuButton.setAttribute('aria-expanded', 'false');
+    setMenuOpen(false);
   }));
+
+  header?.addEventListener('keydown', event => {
+    if (event.key !== 'Escape' || !nav.classList.contains('open') ||
+        !menuButton.getClientRects().length) return;
+    event.preventDefault();
+    setMenuOpen(false);
+    menuButton.focus();
+  });
 }
 
 window.addEventListener('scroll', () => {
