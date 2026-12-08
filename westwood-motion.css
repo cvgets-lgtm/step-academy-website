@@ -1,0 +1,88 @@
+/* Homepage-specific enhancements; content stays visible without JavaScript. */
+html:has(.ww-motion-home) {scroll-padding-block-end:calc(76px + env(safe-area-inset-bottom, 0px))}
+html:has(.ww-motion-home) #main {scroll-margin-top:88px}
+.ww-motion-home {
+  --ww-motion-ease:cubic-bezier(.22,.65,.29,1);
+  --ww-dock-gap:max(12px, env(safe-area-inset-bottom, 0px));
+}
+.ww-motion-home main {overflow-anchor:none}
+.ww-motion-home .reveal {opacity:1;transform:none;transition-delay:0s}
+.ww-motion-home #home {scroll-margin-top:100px}
+.ww-motion-home .site-header .nav-wrap {
+  --ww-header-full:66px; --ww-header-compact:54px;
+  min-height:var(--ww-header-full);transition:min-height 550ms var(--ww-motion-ease);
+}
+.ww-motion-home .site-header.ww-header-compact .nav-wrap {min-height:var(--ww-header-compact)}
+.ww-motion-home .site-header.ww-header-compact .main-nav {max-height:calc(100dvh - 135px)}
+.ww-motion-home .ww-hero h1 .ww-hero-name {color:inherit;font-size:inherit;letter-spacing:inherit}
+.ww-motion-home .ww-hero-image-frame {overflow:hidden}
+.ww-motion-home .ww-contact-dock {
+  position:fixed;z-index:45;inset-inline-end:max(14px, env(safe-area-inset-right, 0px));
+  inset-block-end:var(--ww-dock-gap);display:flex;gap:6px;
+  padding:5px;border:1px solid #dfd7ca;border-radius:12px;
+  background:#fffcf7;box-shadow:0 6px 23px #091a3329;
+}
+.ww-motion-home .ww-contact-dock a {
+  display:flex;align-items:center;justify-content:center;gap:7px;min-height:44px;
+  padding:6px 13px;border-radius:7px;text-decoration:none;font-size:.84rem;
+  line-height:1.3;font-weight:800;color:white;background:#195b48;
+}
+.ww-motion-home .ww-contact-dock .ww-dock-call {background:#102847}
+.ww-motion-home .ww-contact-dock svg {
+  width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.7;
+  stroke-linecap:round;stroke-linejoin:round;
+}
+.ww-motion-home .footer {padding-bottom:calc(74px + var(--ww-dock-gap))}
+.ww-motion-home .site-header:has(.main-nav.open) ~ .ww-contact-dock {visibility:hidden}
+.ww-whiz-clock:not([hidden]) {
+  display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:baseline;column-gap:10px;
+  row-gap:3px;width:100%;max-width:320px;margin:3px 0 0;padding:9px 11px;
+  background:#fffbf1;border:1px solid #e6d8b9;border-radius:7px;
+}
+.ww-whiz-clock-label {grid-column:1/-1;color:#5b472a;font-weight:750;font-size:.75rem}
+.ww-whiz-clock-value {font-weight:800;color:#182a42;font-size:.99rem;font-variant-numeric:tabular-nums}
+.ww-whiz-clock-toggle {
+  grid-column:2;min-height:44px;background:none;border:0;padding:3px 2px;color:#584325;
+  text-decoration:underline;text-underline-offset:3px;font:inherit;font-size:.72rem;cursor:pointer;
+}
+.ww-whiz-clock [hidden] {display:none!important}
+@media (max-width:420px) {
+  .ww-motion-home .ww-contact-dock {inset-inline-end:max(8px, env(safe-area-inset-right, 0px))}
+  .ww-motion-home .ww-contact-dock a {padding-inline:10px}
+}
+@media (min-width:1120px) {
+  .ww-motion-home .site-header .nav-wrap {--ww-header-full:78px;--ww-header-compact:62px}
+  .ww-motion-home .site-header .main-nav a {transition:padding 550ms var(--ww-motion-ease)}
+  .ww-motion-home .site-header.ww-header-compact .main-nav a {padding-block:16px}
+}
+@media (hover:hover) and (pointer:fine) {
+  .ww-motion-home :is(.ww-contact-dock a,.ww-season-button,.nav-cta,.ww-actions .btn,.admissions-actions .btn) {
+    transition:translate 500ms var(--ww-motion-ease),box-shadow 500ms var(--ww-motion-ease),background-color 500ms var(--ww-motion-ease),color 500ms var(--ww-motion-ease);
+  }
+  .ww-motion-home :is(.ww-contact-dock a,.ww-season-button,.nav-cta,.ww-actions .btn,.admissions-actions .btn):hover {
+    translate:0 -2px;box-shadow:0 5px 12px #091a3326;
+  }
+  .ww-motion-home .ww-contact-dock .ww-dock-whatsapp:hover {background:#114b3a}
+  .ww-motion-home .ww-contact-dock .ww-dock-call:hover {background:#091a33}
+}
+@media (prefers-reduced-motion:no-preference) {
+  .ww-motion-home .ww-hero :is(.ww-kicker,.ww-hero-name,.ww-subtitle,.ww-actions) {
+    animation:ww-hero-up 620ms var(--ww-motion-ease) var(--ww-hero-delay,0ms) backwards;
+  }
+  .ww-motion-home .ww-hero-name {--ww-hero-delay:80ms}
+  .ww-motion-home .ww-hero-gold {animation:ww-hero-left 650ms var(--ww-motion-ease) 160ms backwards}
+  .ww-motion-home .ww-subtitle {--ww-hero-delay:230ms}
+  .ww-motion-home .ww-actions {--ww-hero-delay:290ms}
+  .ww-motion-home .ww-hero-image-frame img {animation:ww-hero-zoom 4400ms var(--ww-motion-ease) both}
+  .ww-motion-home .ww-scroll-in:not(:focus-within) {
+    animation:ww-section-in 600ms var(--ww-motion-ease) var(--ww-item-delay,0ms) backwards;
+  }
+}
+@media (prefers-reduced-motion:reduce) {
+  html:has(.ww-motion-home) {scroll-behavior:auto}
+  .ww-motion-home :is(.ww-contact-dock a,.ww-season-button,.nav-cta,.ww-actions .btn,.admissions-actions .btn):hover {translate:none;transform:none}
+}
+@keyframes ww-hero-up {from {opacity:0;transform:translateY(12px)} to {opacity:1;transform:none}}
+@keyframes ww-hero-left {from {opacity:0;transform:translateX(-18px)} to {opacity:1;transform:none}}
+@keyframes ww-hero-zoom {from {transform:scale(1)} to {transform:scale(1.045)}}
+@keyframes ww-section-in {from {opacity:.55;translate:0 9px} to {opacity:1;translate:none}}
