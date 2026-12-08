@@ -1,0 +1,123 @@
+body.westwood-redesign {
+  --ww-navy:#091a33; --ww-deep:#102847; --ww-cream:#f8f3e9; --ww-white:#fffcf7;
+  --ww-text:#17283e; --ww-muted:#43536a; --ww-line:#ddd7cd; --ww-gold:#ecce99;
+  --ww-red:#b51832; --ww-serif:"Playfair Display",Georgia,serif;
+  color:var(--ww-text); background:var(--ww-white);
+}
+.westwood-redesign .container {width:min(1200px,calc(100% - 36px))}
+.westwood-redesign :focus-visible {outline:3px solid #aa2340;outline-offset:4px}
+.westwood-redesign .skip-link {z-index:1100}
+.westwood-redesign main section[id] {scroll-margin-top:95px}
+.westwood-redesign .topbar {background:var(--ww-navy);color:#f2eee6}
+.westwood-redesign .site-header {background:var(--ww-white);border-bottom-color:var(--ww-line);backdrop-filter:none}
+.westwood-redesign .nav-wrap {min-height:66px;gap:8px}
+.westwood-redesign .brand {gap:7px;flex:1 1 auto;min-width:0}
+.westwood-redesign .brand-logo {display:block;flex:0 0 auto;width:clamp(64px,19vw,106px);height:43px;object-fit:contain}
+.westwood-redesign .brand-copy strong {font-size:clamp(10px,2.8vw,14px);line-height:1.2}
+.westwood-redesign .brand-copy span {color:var(--ww-muted);font-size:9px}
+.westwood-redesign .parent-brand {display:flex;order:initial;flex:0 0 auto;min-width:0;padding-left:8px;border-color:var(--ww-line)}
+.westwood-redesign .parent-brand img {display:block;width:clamp(49px,16vw,101px);height:39px;object-fit:contain}
+.westwood-redesign .menu-toggle {display:block;order:2;flex:0 0 auto;width:44px;height:44px;padding:8px;cursor:pointer}
+.westwood-redesign .menu-toggle span {width:21px;margin:4px auto}
+.westwood-redesign .main-nav {display:none;position:absolute;top:100%;inset-inline:max(18px,calc((100% - 1200px)/2));flex-direction:column;align-items:stretch;gap:0;max-height:calc(100vh - 100px);max-height:calc(100dvh - 100px);overflow:auto;padding:9px;border:1px solid var(--ww-line);border-radius:10px;background:var(--ww-white);box-shadow:0 12px 28px #091a3320;color:var(--ww-text)}
+.westwood-redesign .main-nav.open {display:flex}
+.westwood-redesign .main-nav a {padding:12px 11px;min-height:44px}
+.westwood-redesign .main-nav a::after {display:none}
+.westwood-redesign .nav-cta {display:none}
+
+.westwood-redesign .ww-hero {background:linear-gradient(135deg,var(--ww-navy),var(--ww-deep));color:var(--ww-white);padding:clamp(29px,5vw,78px) 0 clamp(29px,4.6vw,70px)}
+.westwood-redesign .ww-hero-layout {display:grid;gap:clamp(23px,4.8vw,68px);align-items:center}
+.westwood-redesign .ww-hero-copy,.westwood-redesign .ww-hero-media {min-width:0}
+.westwood-redesign .ww-kicker {display:block;margin:0 0 13px;color:var(--ww-gold);font-size:.73rem;font-weight:800;line-height:1.5;letter-spacing:.105em;text-transform:uppercase}
+.westwood-redesign .ww-hero h1 {margin:0;color:var(--ww-white);font:600 clamp(2.1rem,4.6vw,4.65rem)/1.02 var(--ww-serif);letter-spacing:-.036em;overflow-wrap:break-word}
+.westwood-redesign .ww-hero h1 span {display:inline-block;color:var(--ww-gold);font-size:.80em;letter-spacing:-.026em}
+.westwood-redesign .ww-subtitle {max-width:38ch;margin:15px 0 0;color:#e0e6ee;font-size:clamp(.94rem,1.5vw,1.11rem);line-height:1.62}
+.westwood-redesign .ww-actions {display:flex;flex-wrap:wrap;align-items:center;gap:7px 18px;margin:19px 0 0}
+.westwood-redesign .ww-actions a {display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:46px;max-width:100%;white-space:normal;padding:0;border:0;color:var(--ww-white);background:transparent;font-size:.88rem;font-weight:800;line-height:1.3;text-underline-offset:.28em;text-decoration:underline;box-shadow:none;transform:none}
+.westwood-redesign .ww-actions a.ww-action-primary {padding:11px 15px;border:1px solid transparent;border-radius:6px;color:#fff;background:var(--ww-red);text-decoration:none}
+.westwood-redesign .ww-actions a.ww-action-primary:hover {background:#901027}
+.westwood-redesign .ww-actions a.ww-action-secondary:hover {color:var(--ww-gold)}
+.westwood-redesign .ww-actions a:focus-visible {outline-color:var(--ww-gold)}
+.westwood-redesign .ww-hero-media {margin:0;overflow:hidden;border:1px solid #e2d4be;border-radius:10px;background:var(--ww-cream);color:var(--ww-text)}
+.westwood-redesign .ww-hero-media img {display:block;width:100%;height:auto;object-fit:contain;background:var(--ww-navy)}
+.westwood-redesign .ww-campus-caption {display:flex;justify-content:space-between;flex-wrap:wrap;gap:1px 11px;padding:9px 13px;color:var(--ww-text);font-size:.79rem;font-weight:800;line-height:1.5}
+.westwood-redesign .ww-campus-caption span {font-weight:600;color:var(--ww-muted)}
+
+.westwood-redesign .ww-trust {background:var(--ww-cream);border-bottom:1px solid var(--ww-line)}
+.westwood-redesign .ww-trust-grid {display:grid;gap:0}
+.westwood-redesign .ww-trust-grid>div {padding:12px 0}
+.westwood-redesign .ww-trust-grid>div+div {border-top:1px solid var(--ww-line)}
+.westwood-redesign .ww-trust-grid strong {display:block;font-size:.91rem;font-weight:800}
+.westwood-redesign .ww-trust-grid span {display:block;margin-top:2px;color:var(--ww-muted);font-size:.83rem;line-height:1.52}
+.westwood-redesign .ww-programmes {padding-block:clamp(42px,6vw,87px);background:var(--ww-white)}
+.westwood-redesign .ww-programmes .section-head {margin-bottom:clamp(24px,4vw,43px)}
+.westwood-redesign .ww-programmes .section-head h2 {margin:0;color:var(--ww-text);font:600 clamp(1.95rem,4.1vw,3.4rem)/1.06 var(--ww-serif);letter-spacing:-.025em}
+.westwood-redesign .ww-programmes .section-head p {color:var(--ww-muted);font-size:.94rem;line-height:1.65}
+.westwood-redesign .ww-program-grid {display:grid;grid-template-columns:minmax(0,1fr);gap:14px;overflow:visible;border:0;border-radius:0;background:transparent;box-shadow:none}
+.westwood-redesign .ww-program-grid>.program-card {min-width:0;padding:clamp(20px,2.3vw,31px);border:1px solid var(--ww-line);border-radius:9px;background:var(--ww-white);box-shadow:none}
+.westwood-redesign .ww-program-grid>.program-card:hover {border-color:#baa994;background:var(--ww-white);transform:none;box-shadow:none}
+.westwood-redesign .ww-program-grid .program-label {color:#735b37;font-size:.72rem;line-height:1.45;letter-spacing:.08em}
+.westwood-redesign .ww-program-grid .program-card h3 {margin:0;color:var(--ww-text);font:600 clamp(1.28rem,2vw,1.65rem)/1.18 var(--ww-serif);letter-spacing:-.021em;overflow-wrap:break-word}
+.westwood-redesign .ww-program-grid .program-card p {color:var(--ww-muted);font-size:.89rem;line-height:1.6}
+.westwood-redesign .ww-program-grid .program-card a {display:inline-flex;align-items:center;gap:6px;min-height:44px;color:var(--ww-navy);font-size:.85rem;text-decoration:underline;text-underline-offset:.25em}
+.westwood-redesign .ww-campus {background:var(--ww-cream)}
+.westwood-redesign .ww-campus-story {isolation:isolate}
+.westwood-redesign .ww-campus-story+.ww-campus-story {border-top:1px solid var(--ww-line)}
+
+.westwood-redesign .ww-admissions {background:var(--ww-deep);border-top:2px solid var(--ww-gold)}
+.westwood-redesign .ww-admissions .admissions-inner {gap:24px;padding-block:clamp(36px,5vw,67px)}
+.westwood-redesign .ww-admissions h2,.westwood-redesign .ww-learning h2 {font-family:var(--ww-serif);font-weight:600;letter-spacing:-.025em}
+.westwood-redesign .ww-admissions .admissions-actions {gap:9px}
+.westwood-redesign .ww-admissions .admissions-actions a {min-height:44px}
+.westwood-redesign .ww-learning {background:var(--ww-cream);color:var(--ww-text);isolation:isolate;border-block:1px solid var(--ww-line)}
+.westwood-redesign .ww-learning .learning-shape {display:none}
+.westwood-redesign .ww-learning .learning-layout {align-items:start}
+.westwood-redesign .ww-learning .learning-copy :is(h2,h2 em) {color:var(--ww-text)}
+.westwood-redesign .ww-learning .learning-copy>.section-kicker {color:#6c5430}
+.westwood-redesign .ww-learning .learning-copy>p {color:var(--ww-muted)}
+.westwood-redesign .ww-learning .learning-list>div {background:var(--ww-white);border-color:var(--ww-line)}
+.westwood-redesign .ww-learning .learning-list :is(strong,small) {color:var(--ww-text)}
+.westwood-redesign .ww-learning .learning-list>div>span {background:var(--ww-navy);color:#fff}
+.westwood-redesign .ww-learning .learning-copy>.btn-light {background:var(--ww-navy);color:#fff}
+.westwood-redesign .ww-learning .learning-resource-card {background:var(--ww-navy);color:#fff;border:1px solid var(--ww-deep)}
+.westwood-redesign .ww-learning .learning-resource-card :is(strong,p,.resource-open,.resource-category) {color:#fff}
+.westwood-redesign .ww-learning .learning-resource-card .resource-category {color:var(--ww-gold)}
+.westwood-redesign .ww-learning .showcase-note p :is(strong,small) {color:var(--ww-text)}
+.westwood-redesign .ww-learning .showcase-note {background:var(--ww-white);border-color:var(--ww-line)}
+
+@media(min-width:620px) {
+  .westwood-redesign .ww-program-grid {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .westwood-redesign .ww-trust-grid {grid-template-columns:repeat(3,minmax(0,1fr))}
+  .westwood-redesign .ww-trust-grid>div {padding:19px 10% 19px 0}
+  .westwood-redesign .ww-trust-grid>div+div {border-top:0;border-left:1px solid var(--ww-line);padding-left:10%}
+}
+@media(min-width:760px) {
+  .westwood-redesign .container {width:min(1200px,calc(100% - 72px))}
+  .westwood-redesign .ww-hero-layout {grid-template-columns:minmax(0,.96fr) minmax(0,1.04fr)}
+  .westwood-redesign .ww-actions {margin-top:25px}
+}
+@media(min-width:760px) and (max-width:950px) {
+  .westwood-redesign .ww-hero h1 {font-size:clamp(2.05rem,4.3vw,2.75rem)}
+}
+@media(min-width:1050px) {.westwood-redesign .ww-program-grid {grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(min-width:1120px) {
+  .westwood-redesign .nav-wrap {min-height:78px;gap:17px}
+  .westwood-redesign .brand {flex:0 0 auto}
+  .westwood-redesign .brand-logo {height:54px}
+  .westwood-redesign .parent-brand {padding-left:14px}
+  .westwood-redesign .parent-brand img {height:47px}
+  .westwood-redesign .menu-toggle {display:none}
+  .westwood-redesign .main-nav {display:flex;position:static;flex-direction:row;align-items:center;gap:clamp(10px,1.2vw,20px);padding:0;max-height:none;overflow:visible;border:0;border-radius:0;box-shadow:none;font-size:clamp(12px,1vw,14px)}
+  .westwood-redesign .main-nav a {min-height:0;padding:24px 0}
+  .westwood-redesign .main-nav a::after {display:block;bottom:15px}
+  .westwood-redesign .nav-cta {display:inline-flex;background:var(--ww-red);padding:10px 12px}
+}
+@media(max-width:379px) {
+  .westwood-redesign .nav-wrap {gap:6px}
+  .westwood-redesign .ww-actions {column-gap:12px}
+  .westwood-redesign .ww-actions a.ww-action-primary {padding-inline:11px}
+}
+@media(prefers-reduced-motion:reduce) {
+  .westwood-redesign :is(.ww-hero,.ww-trust,.ww-programmes,.ww-campus,.site-header) * {animation:none;transition:none}
+  .westwood-redesign :is(.ww-hero,.ww-trust,.ww-programmes,.ww-campus) .reveal {opacity:1;transform:none}
+}
