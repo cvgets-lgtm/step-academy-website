@@ -38,11 +38,11 @@
         </div>
       </a>
 
-      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false">
+      <button class="menu-toggle" type="button" aria-label="Navigation menu" aria-expanded="false" aria-controls="main-navigation">
         <span></span><span></span><span></span>
       </button>
 
-      <nav class="main-nav" aria-label="Main navigation">
+      <nav class="main-nav" id="main-navigation" aria-label="Main navigation">
         <a class="active" href="#home">Home</a>
         <a href="#programs">Programs</a>
         <a href="#learning">Learning Hub</a>
@@ -61,7 +61,7 @@
     </div>
   </header>
 
-  <main id="main">
+  <main id="main" tabindex="-1">
     <section class="hero">
       <div class="hero-grid"></div>
       <div class="hero-glow"></div>
@@ -103,7 +103,7 @@
 
         <div class="student-hero student-hero-merged reveal delay-1">
           <div class="student-frame">
-            <img src="assets/images/hero-student-v4.png" alt="Student representing STEP Academy's academic learning environment">
+            <img src="assets/images/hero-student-v4.png" width="1433" height="1098" fetchpriority="high" alt="Student representing STEP Academy's academic learning environment">
           </div>
 
           <div class="step-orbit-emblem" aria-hidden="true">
@@ -822,9 +822,9 @@
     <section class="admissions" id="admissions">
       <div class="container admissions-inner reveal">
         <div>
-          <span class="section-kicker light">Admissions & Guidance</span>
-          <h2>Choose the right academic path with clarity.</h2>
-          <p>Speak with our campus team about classes, combinations, schedules and admission guidance.</p>
+          <span class="section-kicker light">STEP Academy Westwood Campus</span>
+          <h2>Admissions &amp; Programme Enquiries</h2>
+          <p>Ask our campus team about Matric (Classes 9 and 10), FSc, ICS, or entry test preparation. We can confirm current batches, class timings, and how to register.</p>
         </div>
         <div class="admissions-actions">
           <a class="btn btn-light" href="tel:+923232060059">Call Campus <span>→</span></a>
@@ -917,25 +917,24 @@
       <button class="admissions-popup__close"
               type="button"
               data-popup-close
-              aria-label="Close admissions announcement">×</button>
+              aria-label="Close admissions information">×</button>
 
       <div class="admissions-popup__accent" aria-hidden="true"></div>
-      <p class="admissions-popup__eyebrow">Admissions Announcement</p>
-      <h2 id="admissions-popup-title">October Admissions Open</h2>
-      <p class="admissions-popup__programs">Classes 9 &amp; 10 <span aria-hidden="true">•</span> FSc &amp; ICS</p>
+      <p class="admissions-popup__eyebrow">Westwood Campus Admissions</p>
+      <h2 id="admissions-popup-title">Admissions &amp; Programme Enquiries</h2>
+      <p class="admissions-popup__programs">Matric <span aria-hidden="true">•</span> FSc <span aria-hidden="true">•</span> ICS <span aria-hidden="true">•</span> Entry Test Preparation</p>
       <p class="admissions-popup__description" id="admissions-popup-description">
-        Join STEP Academy Thokar Niaz Baig Campus for concept-based learning, experienced faculty,
-        regular testing, and a disciplined academic environment.
+        Ask the STEP Academy Westwood team about current batches, class timings, and how to register.
       </p>
 
       <div class="admissions-popup__availability">
         <span aria-hidden="true"></span>
-        Limited Seats Available
+        177 Westwood Colony, Thokar Niaz Baig, Lahore
       </div>
 
       <div class="admissions-popup__actions">
-        <a class="admissions-popup__primary" href="#programs">View Programs <span aria-hidden="true">→</span></a>
-        <a class="admissions-popup__secondary" href="#contact">Contact Us <span aria-hidden="true">→</span></a>
+        <a class="admissions-popup__primary" href="#admissions">Ask About Admissions <span aria-hidden="true">→</span></a>
+        <a class="admissions-popup__secondary" href="#programs">View Programmes <span aria-hidden="true">→</span></a>
       </div>
     </section>
   </div>
