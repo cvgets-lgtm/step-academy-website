@@ -53,13 +53,49 @@ body.westwood-redesign {
 .westwood-redesign .ww-programmes .section-head {margin-bottom:clamp(24px,4vw,43px)}
 .westwood-redesign .ww-programmes .section-head h2 {margin:0;color:var(--ww-text);font:600 clamp(1.95rem,4.1vw,3.4rem)/1.06 var(--ww-serif);letter-spacing:-.025em}
 .westwood-redesign .ww-programmes .section-head p {color:var(--ww-muted);font-size:.94rem;line-height:1.65}
-.westwood-redesign .ww-program-grid {display:grid;grid-template-columns:minmax(0,1fr);gap:14px;overflow:visible;border:0;border-radius:0;background:transparent;box-shadow:none}
-.westwood-redesign .ww-program-grid>.program-card {min-width:0;padding:clamp(20px,2.3vw,31px);border:1px solid var(--ww-line);border-radius:9px;background:var(--ww-white);box-shadow:none}
-.westwood-redesign .ww-program-grid>.program-card:hover {border-color:#baa994;background:var(--ww-white);transform:none;box-shadow:none}
-.westwood-redesign .ww-program-grid .program-label {color:#735b37;font-size:.72rem;line-height:1.45;letter-spacing:.08em}
-.westwood-redesign .ww-program-grid .program-card h3 {margin:0;color:var(--ww-text);font:600 clamp(1.28rem,2vw,1.65rem)/1.18 var(--ww-serif);letter-spacing:-.021em;overflow-wrap:break-word}
-.westwood-redesign .ww-program-grid .program-card p {color:var(--ww-muted);font-size:.89rem;line-height:1.6}
-.westwood-redesign .ww-program-grid .program-card a {display:inline-flex;align-items:center;gap:6px;min-height:44px;color:var(--ww-navy);font-size:.85rem;text-decoration:underline;text-underline-offset:.25em}
+.westwood-redesign .ww-program-grid {
+  display:grid;grid-template-columns:minmax(0,1fr);gap:14px;
+}
+.westwood-redesign .ww-program-card {
+  display:flex;flex-direction:column;min-width:0;
+  padding:clamp(16px,2vw,23px) clamp(16px,2vw,23px) 10px;
+  border:1px solid #e1d8ca;border-top:2px solid #c19c57;border-radius:12px;
+  background:#fffdf9;box-shadow:0 3px 12px #091a3306;
+}
+.westwood-redesign .ww-program-marker {display:flex;gap:10px;align-items:center;margin-bottom:12px}
+.westwood-redesign .ww-program-icon {
+  display:grid;place-items:center;flex:0 0 36px;width:36px;height:36px;
+  border-radius:8px;background:var(--ww-navy);color:var(--ww-gold);
+}
+.westwood-redesign .ww-program-icon svg {
+  width:23px;height:23px;fill:none;stroke:currentColor;
+  stroke-width:3;stroke-linecap:round;stroke-linejoin:round;
+}
+.westwood-redesign .ww-program-label {
+  color:#705432;font-size:.73rem;font-weight:800;line-height:1.35;
+  letter-spacing:.08em;text-transform:uppercase;
+}
+.westwood-redesign .ww-program-card h3 {
+  margin:0;color:var(--ww-text);font:600 clamp(1.3rem,2vw,1.58rem)/1.2 var(--ww-serif);
+  letter-spacing:-.022em;overflow-wrap:break-word;
+}
+.westwood-redesign .ww-program-card .ww-program-context {
+  margin:5px 0 0;color:var(--ww-text);font-size:.84rem;font-weight:750;line-height:1.45;
+}
+.westwood-redesign .ww-program-card .ww-program-description {
+  margin:9px 0 12px;color:var(--ww-muted);font-size:.87rem;line-height:1.55;
+}
+.westwood-redesign .ww-program-card .ww-program-link {
+  display:flex;justify-content:space-between;align-items:center;gap:8px;
+  min-height:44px;margin-top:auto;border-top:1px solid #e9e0d1;
+  color:var(--ww-navy);font-size:.84rem;font-weight:800;
+  text-decoration:underline;text-underline-offset:.2em;
+}
+.westwood-redesign .ww-program-link span {color:var(--ww-red);font-size:1rem}
+@media (hover:hover) and (pointer:fine) {
+  .westwood-redesign .ww-program-card:hover {border-color:#c19c57;box-shadow:0 6px 18px #091a3310}
+  .westwood-redesign .ww-program-link:hover {color:var(--ww-red)}
+}
 .westwood-redesign .ww-campus {background:var(--ww-cream)}
 .westwood-redesign .ww-campus-story {isolation:isolate}
 .westwood-redesign .ww-campus-story+.ww-campus-story {border-top:1px solid var(--ww-line)}
