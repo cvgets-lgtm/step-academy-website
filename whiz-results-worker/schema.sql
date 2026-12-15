@@ -1,0 +1,3 @@
+CREATE TABLE IF NOT EXISTS scholarship (roll TEXT PRIMARY KEY, name TEXT NOT NULL, marks INTEGER NOT NULL, total INTEGER NOT NULL, scholarship INTEGER NOT NULL CHECK (scholarship BETWEEN 0 AND 100));
+CREATE TABLE IF NOT EXISTS lookup_limit (hash TEXT PRIMARY KEY, period INTEGER NOT NULL, n INTEGER NOT NULL);
+CREATE INDEX IF NOT EXISTS lookup_limit_period ON lookup_limit(period);
