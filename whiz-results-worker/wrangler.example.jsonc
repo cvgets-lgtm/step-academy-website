@@ -1,10 +1,12 @@
 {
- "name": "step-westwood-whiz-results",
- "main": "src/worker.js",
- "compatibility_date": "2026-12-15",
- "workers_dev": false,
- "preview_urls": false,
- "rules": [{"type":"Text","globs":["**/*.html"],"fallthrough":true}],
- "d1_databases": [{"binding":"DB","database_name":"step-westwood-whiz-results","database_id":"REPLACE_WITH_DATABASE_ID"}],
- "vars": {"TURNSTILE_SITE_KEY":"REPLACE_WITH_SITE_KEY"}
+ "name":"step-westwood-whiz-results",
+ "main":"src/worker.js",
+ "compatibility_date":"2026-12-15",
+ "workers_dev":false,
+ "preview_urls":false,
+ "observability":{"enabled":false},
+ "keep_vars":true,
+ "rules":[{"type":"Text","globs":["**/*.html"],"fallthrough":true}],
+ "d1_databases":[{"binding":"DB","database_name":"step-westwood-whiz-results","database_id":"REPLACE_WITH_DATABASE_ID"}],
+ "routes":[{"pattern":"stepacademythokar.pk/results","zone_name":"stepacademythokar.pk"},{"pattern":"stepacademythokar.pk/results/*","zone_name":"stepacademythokar.pk"}]
 }
