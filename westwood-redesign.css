@@ -157,3 +157,38 @@ body.westwood-redesign {
   .westwood-redesign :is(.ww-hero,.ww-trust,.ww-programmes,.ww-campus,.site-header) * {animation:none;transition:none}
   .westwood-redesign :is(.ww-hero,.ww-trust,.ww-programmes,.ww-campus) .reveal {opacity:1;transform:none}
 }
+
+/* Admissions portrait: contact actions stay before the visual in mobile reading order. */
+.westwood-redesign .ww-admissions .ww-admissions-with-portrait {
+  grid-template-columns: minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(22px, 4vw, 54px);
+}
+.westwood-redesign .ww-admissions .ww-admissions-copy { min-width: 0; }
+.westwood-redesign .ww-admissions .ww-admissions-copy .admissions-actions {
+  justify-content: flex-start;
+  margin-top: 22px;
+}
+.westwood-redesign .ww-admissions .ww-admissions-portrait {
+  min-width: 0;
+  width: 100%;
+  max-width: 580px;
+  margin: 0;
+  border: 1px solid rgba(237, 204, 147, .32);
+  border-radius: 10px;
+  overflow: hidden;
+}
+.westwood-redesign .ww-admissions .ww-admissions-portrait img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  object-position: center 42%;
+}
+@media (min-width: 900px) {
+  .westwood-redesign .ww-admissions .ww-admissions-with-portrait {
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr);
+  }
+  .westwood-redesign .ww-admissions .ww-admissions-portrait { justify-self: end; }
+}
